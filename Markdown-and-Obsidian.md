@@ -15,10 +15,10 @@
 ###### Heading 6
 ```
 => dobijes:
-...
+. . .
 #### Heading 4
 ##### Heading 5
-...
+. . .
 
 \* Ne bi radilo `#Heading` bez razmaka posle tarabe 
 
@@ -229,6 +229,16 @@ Footnote, Heading ID, Emoji.... see https://www.markdownguide.org/extended-synta
 Sacuvani markdown fajl je '.md' , koj neki program onda pretvara u HTML (odnosno u Obsidian-u read privju to radi vec konvertuje u HTML).
 
 Obsidian koraci koriscenja:
-1/ Kreiras novi volt ....TBD * tu stala*
+
+1/ Kreiras novi "volt" ili postojeci folder otvoris sa Obsidianom i on skonta da treba da ga tretira kao svoj "volt" (automacki mu doda ".obsidian"  folder sa obsidian stvarcicama, nista drugo; obsidian  svakako vidi samo .md fajlove i podfoldere). 
+
+2/ Za backup i sinhrnizaciju, jednostavno ko i sve druge fajlove/ foldere, na git (nista spec).
+
+NTS: Verovatno najlaksa organizacija: Jedan big folder "myKnowHowVault" sa puno podfoldera i pod-pod foldera na teme kakogod hocu organizacija, i git sa GitHub private repo za version control i sinhronizaciju - time sve reseno.
 
 
+
+Backlink test:
+
+[[linkujemPrvoNaOvajDoc]]
+[[linkujemDrgoNaOvajDoc]]
