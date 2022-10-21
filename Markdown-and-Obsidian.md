@@ -240,5 +240,5 @@ NTS: Verovatno najlaksa organizacija: Jedan big folder "myKnowHowVault" sa puno 
 
 Backlink test:
 
-[[linkujemPrvoNaOvajDoc]]
+[[linkujemPrvoNaOvajDoc]]  
 [[linkujemDrgoNaOvajDoc]]
